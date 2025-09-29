@@ -23,7 +23,7 @@ Accessible via EC2 public IP using HTTP on port 80.
 ![Static site](screenshots/ec2-site.png)
 
 - EC2 Dashboard
-- Security Group rules
+- EC2 Security Group
 - NGINX Setup
 - Live Website Preview
 
